@@ -1,1 +1,1 @@
-discord.ru
+discord.py
